@@ -1,10 +1,10 @@
 Welcome to the dotfiles wiki!
 
-Other useful functions
+# Other useful functions
 
 ***
 
-Arkenfox
+### Arkenfox
 
 ```
 // Arkenfox User.js
@@ -24,5 +24,7 @@ user_pref("network.http.referer.XOriginPolicy", 0);
 
 ***
 
+# System info
+
 ### How to move to a new system?
-* Update files in hosts/"system name". Eg. "acer", It is my main system so If I have another secondary system I will just make new host like "secsystem" and update flake, If I have to shift to a new main system I will just update the "acer" folder files
+* Update files in hosts/"system name". Eg. "acer", It is my main system so If I have another secondary system I will just make new host like "secsystem" and update flake, If I have to shift to a new main system I will just update the "acer" folder files.__
