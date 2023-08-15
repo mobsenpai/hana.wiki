@@ -32,7 +32,11 @@ user_pref("network.http.referer.XOriginPolicy", 0);
 ### How to nixos rebuild?
 type in terminal -> sudo nixos-rebuild switch --flake .#hostname (acer in my case)
 
-# Zsh config (make it dropdown)
+
+<details>
+<summary>zsh config</summary>
+
+```
 {
   config,
   lib,
@@ -261,3 +265,6 @@ in {
     };
   };
 }
+```
+
+</details>
