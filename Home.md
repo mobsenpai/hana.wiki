@@ -268,3 +268,7 @@ in {
 ```
 
 </details>
+
+### Keybinds
+![hotkeys](https://github.com/MobSenpai/dotfiles/assets/92603465/b301628b-74e5-49bb-b2ad-81e620fae03a)
+
