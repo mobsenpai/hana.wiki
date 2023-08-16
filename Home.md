@@ -15,13 +15,13 @@ Welcome to the dotfiles wiki!
 
 ## :question: <samp>Miscellaneous</samp>
 
-1. How to move to a new system?
+### How to move to a new system?
 
 <p>
 Update files in hosts/"system name". Eg. "acer", It is my main system so If I have another secondary system I will just make new host like "secsystem" and update flake, If I have to shift to a new main system I will just update the "acer" folder files.
 </p>
 
-2. How to nixos rebuild?
+### How to nixos rebuild?
 
 ```
 sudo nixos-rebuild switch --flake .#hostname
