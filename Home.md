@@ -9,11 +9,11 @@ Welcome to the dotfiles wiki!
 
 # 🔧 <samp>System info</samp>
 
-## :keyboard: <samp>Keybinds</samp>
+## ⌨️ <samp>Keybinds</samp>
 
 ![hotkeys](https://github.com/MobSenpai/dotfiles/assets/92603465/b301628b-74e5-49bb-b2ad-81e620fae03a)
 
-## :question: <samp>Miscellaneous</samp>
+## ❓ <samp>Miscellaneous</samp>
 
 ### How to move to a new system?
 
