@@ -7,7 +7,7 @@ Welcome to the dotfiles wiki!
 
 </div>
 
-# :wrench: <samp>System info</samp>
+# 🔧 <samp>System info</samp>
 
 ## :keyboard: <samp>Keybinds</samp>
 
