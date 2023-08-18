@@ -26,3 +26,9 @@ Update files in hosts/"system name". Eg. "acer", It is my main system so If I ha
 ```
 sudo nixos-rebuild switch --flake .#hostname
 ```
+
+### How to cleanup nixos
+```
+nix-collect-garbage -d
+sudo nix-collect-garbage -d
+```
