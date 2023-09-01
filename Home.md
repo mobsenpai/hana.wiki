@@ -24,7 +24,7 @@ Update files in hosts/"system name". Eg. "acer", It is my main system so If I ha
 ### How to nixos rebuild?
 
 ```
-sudo nixos-rebuild switch --flake .#hostname
+sudo nixos-rebuild switch --flake .#hostName
 ```
 
 ### How to use nix shell to install packages?
