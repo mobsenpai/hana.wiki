@@ -47,4 +47,7 @@ Control+B n to switch to the next window
 Control+B 0-9 to switch to a window by index number.
 
 Git PAT
+
+```
 git remote set-url origin https://<TOKEN>@github.com/<USERNAME>/<REPOSITORYNAME>.git
+```
