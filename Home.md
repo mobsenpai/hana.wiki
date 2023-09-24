@@ -11,7 +11,7 @@ Welcome to the dotfiles wiki!
 
 ## ⌨️ <samp>Keybinds</samp>
 
-![hotkeys](https://github.com/MobSenpai/dotfiles/assets/92603465/b301628b-74e5-49bb-b2ad-81e620fae03a)
+![hotkeys](https://github.com/MobSenpai/dotfiles/assets/92603465/6701f929-b088-4e16-86a8-07da31673833)
 
 ## ❓ <samp>Miscellaneous</samp>
 
@@ -40,11 +40,6 @@ sudo nix-collect-garbage -d
 ```
 
 ## ❓ <samp>Efficient usage (WIP)</samp>
-Tmux (super + s)
-Control+B c to create a new window
-Control+B p to switch to the previous window
-Control+B n to switch to the next window
-Control+B 0-9 to switch to a window by index number.
 
 Git PAT
 
