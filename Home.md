@@ -46,3 +46,7 @@ Git PAT
 ```
 git remote set-url origin https://<TOKEN>@github.com/<USERNAME>/<REPOSITORYNAME>.git
 ```
+Neofetch bug: wallpaper image not changing.
+```
+neofetch --clean
+```
