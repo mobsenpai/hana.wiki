@@ -21,6 +21,10 @@ Update files in hosts/"system name". Eg. "acer", It is my main system so If I ha
 ```
 sudo nixos-rebuild switch --flake .#hostName
 ```
+If I have flake.nix file in a seperate directory, say ".setup", then
+```
+sudo nixos-rebuild switch --flake .setup#hostName
+```
 ### How to use nix shell to install packages?
 ```
 nix shell nixpkgs#packageName
