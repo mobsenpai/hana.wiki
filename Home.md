@@ -7,8 +7,8 @@ Welcome to the dotfiles wiki!
 </div>
 
 # 🔧 <samp>System info</samp>
+### These are my personal ideologies towards using nixos
 <p>
-These are my personal ideologies towards using nixos
 This particular "yuki" configuration contains configuration for related stuff, like X-wm's or DE's whose settings don't interfere with each other.
 If one has to make config for something like wayland then make another folder for it, and enable it in flake.nix
 Now you can just switch between these two using home-manager switch
