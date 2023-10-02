@@ -38,6 +38,7 @@ If I have flake.nix file in a seperate directory, say ".setup", then
 ```
 sudo nixos-rebuild switch --flake .setup#hostName
 ```
+I use .setup and so the same is configured in my bash.nix file. If you want your own folder name then also change the name in bash.nix.
 ### How to use nix shell to install packages?
 ```
 nix shell nixpkgs#packageName
