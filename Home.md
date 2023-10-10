@@ -62,3 +62,4 @@ nix develop directly in neovim [figsoda/nix-develop](https://github.com/figsoda/
 ```
 :NixDevelop ~/path_to_flake_config
 ```
+note you need to either change rev or sha256 to tell nix to update this package. This is why use a version and give it to rev as variable, so that you can upate it when you change the version
