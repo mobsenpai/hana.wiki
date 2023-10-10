@@ -20,10 +20,6 @@ The modules folder contain stuff related to "installation of wm's or de's", thei
 My hardware-configuration file is very universal as it uses variable names for disks so can be used without changing anything. If will only need to change when using very particular hardware that needs some modules and stuff to enabled.
 </p>
 
-
-## ⌨️ <samp>Keybinds</samp>
-![hotkeys](https://github.com/MobSenpai/dotfiles/assets/92603465/6701f929-b088-4e16-86a8-07da31673833)
-
 ## ❓ <samp>Miscellaneous</samp>
 ### How to move to a new system?
 <p>
