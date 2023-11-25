@@ -9,15 +9,10 @@ Welcome to the dotfiles wiki!
 # 🔧 <samp>System info</samp>
 ### These are my personal ideologies towards using nixos
 <p>
-This particular "yuki" configuration contains configuration for related stuff, like X-wm's or DE's whose settings don't interfere with each other.
-If one has to make config for something like wayland then make another folder for it, and enable it in flake.nix
-Now you can just switch between these two using home-manager switch
 
 Instead of changing font size or xcursor size use, dpi settings which will help to keep it global, in a way that you can use the same configuration on small screens and large screens.
 
-The modules folder contain stuff related to "installation of wm's or de's", their particular configs will be made in folder of "yuki" if they can exist with same configuration like you can enable picom for both awesomewm and bspwm, those things go to folders like "yuki". The modules folder will do the installation job of wm's and de's, their particular system config, like overlays and stuff, in a way that all configs can be enabled together and it does not affect the other. Ex : Do's - install packages, duplicate packages can be declared, Dont's - enable multiple display manager.
-
-My hardware-configuration file is very universal as it uses variable names for disks so can be used without changing anything. If will only need to change when using very particular hardware that needs some modules and stuff to enabled.
+My hardware-configuration file is very universal as it uses variable names for disks so can be used without changing anything.
 </p>
 
 ## ❓ <samp>Miscellaneous</samp>
