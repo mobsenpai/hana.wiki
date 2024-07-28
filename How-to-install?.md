@@ -50,16 +50,16 @@
 6. Install nixos from flake
 
    ```bash
-   $ nixos-install --flake 'github:MobSenpai/dotfiles#hp'
+   $ nixos-install --flake 'github:mobsenpai/hana#hana'
    ```
 
    or
 
    ```bash
    $ cd
-   $ git clone https://github.com/MobSenpai/dotfiles.git
+   $ git clone https://github.com/mobsenpai/hana.git
    $ cd dotfiles
-   $ nixos-install --flake .#hp
+   $ nixos-install --flake .#hana
    ```
 
 7. Reboot, login as normal user. By default `initialPassword` is used, you can change username and password to your own
@@ -67,14 +67,14 @@
 8. Install the home manager configuration
 
    ```bash
-   $ home-manager switch --flake 'github:yashraj/dotfiles#yashraj@hp'
+   $ home-manager switch --flake 'github:mobsenpai/hana#yashraj@hana'
    ```
 
    or (if already have dotfiles locally)
 
    ```bash
    $ cd dotfiles
-   $ home-manager switch --flake .#yashraj@hp
+   $ home-manager switch --flake .#yashraj@hana
    ```
 
 9. Start hyprland by running `Hyprland` in the TTY session
