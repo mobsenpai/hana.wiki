@@ -15,6 +15,16 @@ nix shell nixpkgs#packageName
 $ nix-env -f channel:nixos-unstable -iA unrar
 ```
 
+- [x] Use nix profile to install packages
+```
+nix profile install nixpkgs#packageName
+```
+
+If a flake named nixpkgs-unstable added then,
+```
+nix profile install nixpkgs-unstable#packageName
+```
+
 - [x] How to cleanup nixos
 ```
 nix-collect-garbage -d
