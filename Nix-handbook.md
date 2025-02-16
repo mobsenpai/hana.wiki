@@ -35,3 +35,9 @@ sudo nix-collect-garbage -d
 ```
 git remote set-url origin https://<TOKEN>@github.com/<USERNAME>/<REPOSITORYNAME>.git
 ```
+
+- [x] Activate templates
+```
+cd templates/<foldername>
+nix shell
+```
