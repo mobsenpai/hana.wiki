@@ -15,6 +15,12 @@ nix shell nixpkgs#packageName
 $ nix-env -f channel:nixos-unstable -iA unrar
 ```
 
+- [x] templates create in a project folder
+```
+nix flake init --template ~/[location of flake folder]/.#nameOfTemplate
+nix flake init --template ~/.setup/.#web-dev-shell
+```
+
 - [x] Use nix profile to install packages
 ```
 nix profile install nixpkgs#packageName
@@ -39,5 +45,5 @@ git remote set-url origin https://<TOKEN>@github.com/<USERNAME>/<REPOSITORYNAME>
 - [x] Activate templates
 ```
 cd templates/<foldername>
-nix shell
+nix develop
 ```
